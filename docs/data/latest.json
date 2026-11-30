@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-11-29T12:50:16.299939-08:00",
+  "checked_at": "2026-11-29T18:55:16.503803-08:00",
   "source": "https://recsports.usc.edu/rec-facilities/operating-hours/",
-  "content_hash": "fa1e6a5271ffd455",
+  "content_hash": "1fb169e3e3dc3fcc",
   "conditional_304": false,
   "parsed": {
     "updated_label": null,
@@ -9,7 +9,7 @@
       "Comp Pool": [
         {
           "weekday": "Mon",
-          "date": "2026-11-23",
+          "date": "2026-11-30",
           "raw": "12pm-2pm",
           "windows": [
             [
@@ -22,7 +22,7 @@
         },
         {
           "weekday": "Tue",
-          "date": "2026-11-24",
+          "date": "2026-12-01",
           "raw": "12pm-2pm",
           "windows": [
             [
@@ -35,7 +35,7 @@
         },
         {
           "weekday": "Wed",
-          "date": "2026-11-25",
+          "date": "2026-12-02",
           "raw": "12pm-2pm",
           "windows": [
             [
@@ -48,88 +48,33 @@
         },
         {
           "weekday": "Thu",
-          "date": "2026-11-26",
-          "raw": "CLOSED",
-          "windows": [],
-          "closed": true,
-          "flags": []
-        },
-        {
-          "weekday": "Fri",
-          "date": "2026-11-27",
-          "raw": "CLOSED",
-          "windows": [],
-          "closed": true,
-          "flags": []
-        },
-        {
-          "weekday": "Sat",
-          "date": "2026-11-28",
-          "raw": "CLOSED",
-          "windows": [],
-          "closed": true,
-          "flags": []
-        },
-        {
-          "weekday": "Sun",
-          "date": "2026-11-29",
-          "raw": "11am-2pm",
+          "date": "2026-12-03",
+          "raw": "12pm-2pm",
           "windows": [
             [
-              660,
+              720,
               840
             ]
           ],
           "closed": false,
           "flags": []
-        }
-      ],
-      "Dive Pool": [
+        },
         {
-          "weekday": "Mon",
-          "date": "2026-11-23",
-          "raw": "6am-8am, 11am-12pm, & 4pm-6pm",
+          "weekday": "Fri",
+          "date": "2026-12-04",
+          "raw": "12pm-2pm",
           "windows": [
             [
-              360,
-              480
-            ],
-            [
-              660,
-              720
-            ],
-            [
-              960,
-              1080
+              720,
+              840
             ]
           ],
           "closed": false,
           "flags": []
         },
         {
-          "weekday": "Tue",
-          "date": "2026-11-24",
-          "raw": "6am-8am, 11am-12pm, & 4pm-6pm",
-          "windows": [
-            [
-              360,
-              480
-            ],
-            [
-              660,
-              720
-            ],
-            [
-              960,
-              1080
-            ]
-          ],
-          "closed": false,
-          "flags": []
-        },
-        {
-          "weekday": "Wed",
-          "date": "2026-11-25",
+          "weekday": "Sat",
+          "date": "2026-12-05",
           "raw": "11am-12pm",
           "windows": [
             [
@@ -141,68 +86,177 @@
           "flags": []
         },
         {
-          "weekday": "Thu",
-          "date": "2026-11-26",
-          "raw": "CLOSED",
-          "windows": [],
-          "closed": true,
-          "flags": []
-        },
-        {
-          "weekday": "Fri",
-          "date": "2026-11-27",
-          "raw": "CLOSED",
-          "windows": [],
-          "closed": true,
-          "flags": []
-        },
-        {
-          "weekday": "Sat",
-          "date": "2026-11-28",
-          "raw": "CLOSED",
-          "windows": [],
-          "closed": true,
-          "flags": []
-        },
-        {
           "weekday": "Sun",
-          "date": "2026-11-29",
+          "date": "2026-12-06",
           "raw": "CLOSED",
           "windows": [],
           "closed": true,
           "flags": []
         }
+      ],
+      "Dive Pool": [
+        {
+          "weekday": "Mon",
+          "date": "2026-11-30",
+          "raw": "6am-8am, 11am-12pm, & 4pm-6pm",
+          "windows": [
+            [
+              360,
+              480
+            ],
+            [
+              660,
+              720
+            ],
+            [
+              960,
+              1080
+            ]
+          ],
+          "closed": false,
+          "flags": []
+        },
+        {
+          "weekday": "Tue",
+          "date": "2026-12-01",
+          "raw": "6am-8am, 11am-12pm, & 4pm-6pm",
+          "windows": [
+            [
+              360,
+              480
+            ],
+            [
+              660,
+              720
+            ],
+            [
+              960,
+              1080
+            ]
+          ],
+          "closed": false,
+          "flags": []
+        },
+        {
+          "weekday": "Wed",
+          "date": "2026-12-02",
+          "raw": "6am-8am, 11am-12pm, & 4pm-6pm",
+          "windows": [
+            [
+              360,
+              480
+            ],
+            [
+              660,
+              720
+            ],
+            [
+              960,
+              1080
+            ]
+          ],
+          "closed": false,
+          "flags": []
+        },
+        {
+          "weekday": "Thu",
+          "date": "2026-12-03",
+          "raw": "6am-8am, 11am-12pm, & 4pm-6pm",
+          "windows": [
+            [
+              360,
+              480
+            ],
+            [
+              660,
+              720
+            ],
+            [
+              960,
+              1080
+            ]
+          ],
+          "closed": false,
+          "flags": []
+        },
+        {
+          "weekday": "Fri",
+          "date": "2026-12-04",
+          "raw": "6am-8am, 11am-12pm, & 4pm-6pm",
+          "windows": [
+            [
+              360,
+              480
+            ],
+            [
+              660,
+              720
+            ],
+            [
+              960,
+              1080
+            ]
+          ],
+          "closed": false,
+          "flags": []
+        },
+        {
+          "weekday": "Sat",
+          "date": "2026-12-05",
+          "raw": "12pm-2pm",
+          "windows": [
+            [
+              720,
+              840
+            ]
+          ],
+          "closed": false,
+          "flags": []
+        },
+        {
+          "weekday": "Sun",
+          "date": "2026-12-06",
+          "raw": "11am-2pm",
+          "windows": [
+            [
+              660,
+              840
+            ]
+          ],
+          "closed": false,
+          "flags": []
+        }
       ]
     },
     "unconsumed": [
-      "22/26"
+      "29/26"
     ]
   },
   "coverage": {
     "today": "2026-11-29",
-    "today_covered": true,
-    "posted_through": "2026-11-29",
+    "today_covered": false,
+    "posted_through": "2026-12-06",
     "days_past_end": 0,
-    "swimmable_today": 1
+    "swimmable_today": null
   },
   "parse_health": {
     "status": "degraded",
     "pools": 2,
     "rows": 14,
-    "windows": 11,
+    "windows": 23,
     "anomaly_rows": 0,
     "rows_with_dropped_windows": 0,
     "unattributed_windows": 0,
     "unconsumed": [
-      "22/26"
+      "29/26"
     ],
     "unconsumed_total": 1
   },
   "generator": {
     "tool": "scrape.py",
     "version": "1.1.0",
-    "git_sha": "9b8a85fa73e9",
-    "written_at": "2026-11-29T12:50:16.444981-08:00"
+    "git_sha": "854449a30db8",
+    "written_at": "2026-11-29T18:55:16.663388-08:00"
   },
-  "raw_block": "<h3 class=\"wp-block-heading has-text-align-left\">Rec Swim Hours</h3>\n<p class=\"has-small-font-size wp-block-paragraph\">Rec swim hours are subject to change; check the website regularly before coming in*.</p>\n<p class=\"has-small-font-size wp-block-paragraph\">Lanes are available on a first-come, first-served basis during the following times for recreational lap swimming only.</p>\n<p class=\"wp-block-paragraph\"><strong>*<em>Updated 11</em>/<em>22/26</em></strong></p>\n<h3 class=\"wp-block-heading has-text-align-left\">Comp Pool</h3>\n<p class=\"has-text-align-left has-small-font-size wp-block-paragraph\">Mon, 11/23: 12pm-2pm</p>\n<p class=\"has-small-font-size wp-block-paragraph\">Tue, 11/24: 12pm-2pm</p>\n<p class=\"has-text-align-left has-small-font-size wp-block-paragraph\">Wed, 11/25: 12pm-2pm</p>\n<p class=\"has-text-align-left has-small-font-size wp-block-paragraph\">Thu, 11/26: CLOSED </p>\n<p class=\"has-small-font-size wp-block-paragraph\">Fri, 11/27: CLOSED </p>\n<p class=\"has-text-align-left has-small-font-size wp-block-paragraph\">Sat, 11/28: CLOSED</p>\n<p class=\"has-small-font-size wp-block-paragraph\">Sun, 11/29: 11am-2pm</p>\n<p class=\"has-text-align-left has-small-font-size wp-block-paragraph\"></p>\n<p class=\"has-small-font-size wp-block-paragraph\"></p>\n<h3 class=\"wp-block-heading has-text-align-left\">Dive Pool</h3>\n<p class=\"has-text-align-left has-small-font-size wp-block-paragraph\">Mon, 11/23: 6am-8am, 11am-12pm, &amp; 4pm-6pm</p>\n<p class=\"has-small-font-size wp-block-paragraph\">Tue, 11/24: 6am-8am, 11am-12pm, &amp; 4pm-6pm</p>\n<p class=\"has-text-align-left has-small-font-size wp-block-paragraph\">Wed, 11/25: 11am-12pm </p>\n<p class=\"has-small-font-size wp-block-paragraph\">Thu, 11/26: CLOSED</p>\n<p class=\"has-text-align-left has-small-font-size wp-block-paragraph\">Fri, 11/27: CLOSED</p>\n<p class=\"has-small-font-size wp-block-paragraph\">Sat, 11/28: CLOSED</p>\n<p class=\"has-small-font-size wp-block-paragraph\">Sun, 11/29: CLOSED</p>\n<p class=\"has-small-font-size wp-block-paragraph\"></p>\n<p class=\"has-small-font-size wp-block-paragraph\"></p>"
+  "raw_block": "<h3 class=\"wp-block-heading has-text-align-left\">Rec Swim Hours</h3>\n<p class=\"has-small-font-size wp-block-paragraph\">Rec swim hours are subject to change; check the website regularly before coming in*.</p>\n<p class=\"has-small-font-size wp-block-paragraph\">Lanes are available on a first-come, first-served basis during the following times for recreational lap swimming only.</p>\n<p class=\"wp-block-paragraph\"><strong>*<em>Updated 11</em>/<em>29/26</em></strong></p>\n<h3 class=\"wp-block-heading has-text-align-left\">Comp Pool</h3>\n<p class=\"has-text-align-left has-small-font-size wp-block-paragraph\">Mon, 11/30: 12pm-2pm</p>\n<p class=\"has-small-font-size wp-block-paragraph\">Tue, 12/1: 12pm-2pm</p>\n<p class=\"has-text-align-left has-small-font-size wp-block-paragraph\">Wed, 12/2: 12pm-2pm</p>\n<p class=\"has-text-align-left has-small-font-size wp-block-paragraph\">Thu, 12/3: 12pm-2pm</p>\n<p class=\"has-small-font-size wp-block-paragraph\">Fri, 12/4: 12pm-2pm</p>\n<p class=\"has-text-align-left has-small-font-size wp-block-paragraph\">Sat, 12/5: 11am-12pm</p>\n<p class=\"has-small-font-size wp-block-paragraph\">Sun, 12/6: CLOSED</p>\n<p class=\"has-text-align-left has-small-font-size wp-block-paragraph\"></p>\n<p class=\"has-small-font-size wp-block-paragraph\"></p>\n<h3 class=\"wp-block-heading has-text-align-left\">Dive Pool</h3>\n<p class=\"has-text-align-left has-small-font-size wp-block-paragraph\">Mon, 11/30: 6am-8am, 11am-12pm, &amp; 4pm-6pm</p>\n<p class=\"has-small-font-size wp-block-paragraph\">Tue, 12/1: 6am-8am, 11am-12pm, &amp; 4pm-6pm</p>\n<p class=\"has-text-align-left has-small-font-size wp-block-paragraph\">Wed, 12/2: 6am-8am, 11am-12pm, &amp; 4pm-6pm</p>\n<p class=\"has-small-font-size wp-block-paragraph\">Thu, 12/3: 6am-8am, 11am-12pm, &amp; 4pm-6pm</p>\n<p class=\"has-text-align-left has-small-font-size wp-block-paragraph\">Fri, 12/4: 6am-8am, 11am-12pm, &amp; 4pm-6pm</p>\n<p class=\"has-small-font-size wp-block-paragraph\">Sat, 12/5: 12pm-2pm</p>\n<p class=\"has-small-font-size wp-block-paragraph\">Sun, 12/6: 11am-2pm</p>\n<p class=\"has-small-font-size wp-block-paragraph\"></p>\n<p class=\"has-small-font-size wp-block-paragraph\"></p>"
 }
