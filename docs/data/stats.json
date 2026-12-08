@@ -1,8 +1,8 @@
 {
-  "checks_total": 357,
+  "checks_total": 358,
   "changes_total": 42,
-  "checks_with_today_covered": 305,
-  "coverage_rate": 0.854,
+  "checks_with_today_covered": 306,
+  "coverage_rate": 0.855,
   "median_post_lag_hours": 10.0,
   "weeks": [
     {
