@@ -1,16 +1,10 @@
 {
-  "checks_total": 366,
-  "changes_total": 42,
-  "checks_with_today_covered": 314,
+  "checks_total": 367,
+  "changes_total": 43,
+  "checks_with_today_covered": 315,
   "coverage_rate": 0.858,
-  "median_post_lag_hours": 10.0,
+  "median_post_lag_hours": 8.2,
   "weeks": [
-    {
-      "week_of": "2026-09-21",
-      "first_seen": "2026-09-20T17:27:29.060506-07:00",
-      "lag_hours": -6.5,
-      "censored": false
-    },
     {
       "week_of": "2026-09-28",
       "first_seen": "2026-09-27T22:47:20.858965-07:00",
@@ -75,6 +69,12 @@
       "week_of": "2026-12-07",
       "first_seen": "2026-12-07T00:52:24.593007-08:00",
       "lag_hours": 0.9,
+      "censored": false
+    },
+    {
+      "week_of": "2026-12-14",
+      "first_seen": "2026-12-14T06:49:42.113494-08:00",
+      "lag_hours": 6.8,
       "censored": false
     }
   ]
