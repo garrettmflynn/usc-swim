@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-18T15:00:43.225281-08:00",
+  "checked_at": "2026-12-18T22:52:45.518413-08:00",
   "source": "https://recsports.usc.edu/rec-facilities/operating-hours/",
   "content_hash": "7b339f278d9b7f7a",
   "conditional_304": false,
@@ -223,8 +223,8 @@
   "generator": {
     "tool": "scrape.py",
     "version": "1.1.0",
-    "git_sha": "3574a0579ada",
-    "written_at": "2026-12-18T15:00:43.384212-08:00"
+    "git_sha": "4d294aa9542a",
+    "written_at": "2026-12-18T22:52:45.665230-08:00"
   },
   "raw_block": "<h3 class=\"wp-block-heading has-text-align-left\">Rec Swim Hours</h3>\n<p class=\"has-small-font-size wp-block-paragraph\">Rec swim hours are subject to change; check the website regularly before coming in*.</p>\n<p class=\"has-small-font-size wp-block-paragraph\">Lanes are available on a first-come, first-served basis during the following times for recreational lap swimming only.</p>\n<p class=\"wp-block-paragraph\"><strong>*<em>Updated 1</em>2<em>/15/26</em></strong></p>\n<h3 class=\"wp-block-heading has-text-align-left\">Comp Pool</h3>\n<p class=\"has-text-align-left has-small-font-size wp-block-paragraph\">Mon, 12/14: 12pm-2pm</p>\n<p class=\"has-small-font-size wp-block-paragraph\">Tue, 12/15: 12pm-2pm</p>\n<p class=\"has-text-align-left has-small-font-size wp-block-paragraph\">Wed, 12/16: 12pm-2pm</p>\n<p class=\"has-text-align-left has-small-font-size wp-block-paragraph\">Thu, 12/17: 12pm-2pm</p>\n<p class=\"has-small-font-size wp-block-paragraph\">Fri, 12/18: Closed</p>\n<p class=\"has-text-align-left has-small-font-size wp-block-paragraph\">Sat, 12/19: Closed</p>\n<p class=\"has-small-font-size wp-block-paragraph\">Sun, 12/20: Closed</p>\n<p class=\"has-text-align-left has-small-font-size wp-block-paragraph\"></p>\n<p class=\"has-small-font-size wp-block-paragraph\"></p>\n<h3 class=\"wp-block-heading has-text-align-left\">Dive Pool</h3>\n<p class=\"has-text-align-left has-small-font-size wp-block-paragraph\">Mon, 12/14: 6am-8am, 11am-12pm, &amp; 4pm-6pm</p>\n<p class=\"has-small-font-size wp-block-paragraph\">Tue, 12/15: 6am-8am &amp; 11am-12pm</p>\n<p class=\"has-text-align-left has-small-font-size wp-block-paragraph\">Wed, 12/16: 6am-8am, 11am-12pm, &amp; 4pm-6pm</p>\n<p class=\"has-small-font-size wp-block-paragraph\">Thu, 12/17: 6am-8am, 11am-12pm, &amp; 4pm-6pm</p>\n<p class=\"has-text-align-left has-small-font-size wp-block-paragraph\">Fri, 12/18: 6am-8am</p>\n<p class=\"has-small-font-size wp-block-paragraph\">Sat, 12/19: Closed</p>\n<p class=\"has-small-font-size wp-block-paragraph\">Sun, 12/20: Closed</p>\n<p class=\"has-small-font-size wp-block-paragraph\"></p>\n<p class=\"has-small-font-size wp-block-paragraph\"></p>"
 }
