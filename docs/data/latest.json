@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-20T16:40:14.981767-08:00",
+  "checked_at": "2026-12-20T22:12:24.182672-08:00",
   "source": "https://recsports.usc.edu/rec-facilities/operating-hours/",
-  "content_hash": "7b339f278d9b7f7a",
+  "content_hash": "f7660a6966c09506",
   "conditional_304": false,
   "parsed": {
     "updated_label": null,
@@ -9,59 +9,39 @@
       "Comp Pool": [
         {
           "weekday": "Mon",
-          "date": "2026-12-14",
-          "raw": "12pm-2pm",
-          "windows": [
-            [
-              720,
-              840
-            ]
-          ],
-          "closed": false,
+          "date": "2026-12-21",
+          "raw": "Closed",
+          "windows": [],
+          "closed": true,
           "flags": []
         },
         {
           "weekday": "Tue",
-          "date": "2026-12-15",
-          "raw": "12pm-2pm",
-          "windows": [
-            [
-              720,
-              840
-            ]
-          ],
-          "closed": false,
+          "date": "2026-12-22",
+          "raw": "Closed",
+          "windows": [],
+          "closed": true,
           "flags": []
         },
         {
           "weekday": "Wed",
-          "date": "2026-12-16",
-          "raw": "12pm-2pm",
-          "windows": [
-            [
-              720,
-              840
-            ]
-          ],
-          "closed": false,
+          "date": "2026-12-23",
+          "raw": "Closed",
+          "windows": [],
+          "closed": true,
           "flags": []
         },
         {
           "weekday": "Thu",
-          "date": "2026-12-17",
-          "raw": "12pm-2pm",
-          "windows": [
-            [
-              720,
-              840
-            ]
-          ],
-          "closed": false,
+          "date": "2026-12-24",
+          "raw": "Closed",
+          "windows": [],
+          "closed": true,
           "flags": []
         },
         {
           "weekday": "Fri",
-          "date": "2026-12-18",
+          "date": "2026-12-25",
           "raw": "Closed",
           "windows": [],
           "closed": true,
@@ -69,7 +49,7 @@
         },
         {
           "weekday": "Sat",
-          "date": "2026-12-19",
+          "date": "2026-12-26",
           "raw": "Closed",
           "windows": [],
           "closed": true,
@@ -77,7 +57,7 @@
         },
         {
           "weekday": "Sun",
-          "date": "2026-12-20",
+          "date": "2026-12-27",
           "raw": "Closed",
           "windows": [],
           "closed": true,
@@ -87,100 +67,47 @@
       "Dive Pool": [
         {
           "weekday": "Mon",
-          "date": "2026-12-14",
-          "raw": "6am-8am, 11am-12pm, & 4pm-6pm",
-          "windows": [
-            [
-              360,
-              480
-            ],
-            [
-              660,
-              720
-            ],
-            [
-              960,
-              1080
-            ]
-          ],
-          "closed": false,
+          "date": "2026-12-21",
+          "raw": "Closed",
+          "windows": [],
+          "closed": true,
           "flags": []
         },
         {
           "weekday": "Tue",
-          "date": "2026-12-15",
-          "raw": "6am-8am & 11am-12pm",
-          "windows": [
-            [
-              360,
-              480
-            ],
-            [
-              660,
-              720
-            ]
-          ],
-          "closed": false,
+          "date": "2026-12-22",
+          "raw": "Closed",
+          "windows": [],
+          "closed": true,
           "flags": []
         },
         {
           "weekday": "Wed",
-          "date": "2026-12-16",
-          "raw": "6am-8am, 11am-12pm, & 4pm-6pm",
-          "windows": [
-            [
-              360,
-              480
-            ],
-            [
-              660,
-              720
-            ],
-            [
-              960,
-              1080
-            ]
-          ],
-          "closed": false,
+          "date": "2026-12-23",
+          "raw": "Closed",
+          "windows": [],
+          "closed": true,
           "flags": []
         },
         {
           "weekday": "Thu",
-          "date": "2026-12-17",
-          "raw": "6am-8am, 11am-12pm, & 4pm-6pm",
-          "windows": [
-            [
-              360,
-              480
-            ],
-            [
-              660,
-              720
-            ],
-            [
-              960,
-              1080
-            ]
-          ],
-          "closed": false,
+          "date": "2026-12-24",
+          "raw": "Closed",
+          "windows": [],
+          "closed": true,
           "flags": []
         },
         {
           "weekday": "Fri",
-          "date": "2026-12-18",
-          "raw": "6am-8am",
-          "windows": [
-            [
-              360,
-              480
-            ]
-          ],
-          "closed": false,
+          "date": "2026-12-25",
+          "raw": "Closed",
+          "windows": [],
+          "closed": true,
           "flags": []
         },
         {
           "weekday": "Sat",
-          "date": "2026-12-19",
+          "date": "2026-12-26",
           "raw": "Closed",
           "windows": [],
           "closed": true,
@@ -188,7 +115,7 @@
         },
         {
           "weekday": "Sun",
-          "date": "2026-12-20",
+          "date": "2026-12-27",
           "raw": "Closed",
           "windows": [],
           "closed": true,
@@ -197,34 +124,34 @@
       ]
     },
     "unconsumed": [
-      "/15/26"
+      "/20/26"
     ]
   },
   "coverage": {
     "today": "2026-12-20",
-    "today_covered": true,
-    "posted_through": "2026-12-20",
+    "today_covered": false,
+    "posted_through": "2026-12-27",
     "days_past_end": 0,
-    "swimmable_today": 0
+    "swimmable_today": null
   },
   "parse_health": {
     "status": "degraded",
     "pools": 2,
     "rows": 14,
-    "windows": 16,
+    "windows": 0,
     "anomaly_rows": 0,
     "rows_with_dropped_windows": 0,
     "unattributed_windows": 0,
     "unconsumed": [
-      "/15/26"
+      "/20/26"
     ],
     "unconsumed_total": 1
   },
   "generator": {
     "tool": "scrape.py",
     "version": "1.1.0",
-    "git_sha": "7ad21d038485",
-    "written_at": "2026-12-20T16:40:15.069525-08:00"
+    "git_sha": "ae2a6fd1f6c7",
+    "written_at": "2026-12-20T22:12:39.431194-08:00"
   },
-  "raw_block": "<h3 class=\"wp-block-heading has-text-align-left\">Rec Swim Hours</h3>\n<p class=\"has-small-font-size wp-block-paragraph\">Rec swim hours are subject to change; check the website regularly before coming in*.</p>\n<p class=\"has-small-font-size wp-block-paragraph\">Lanes are available on a first-come, first-served basis during the following times for recreational lap swimming only.</p>\n<p class=\"wp-block-paragraph\"><strong>*<em>Updated 1</em>2<em>/15/26</em></strong></p>\n<h3 class=\"wp-block-heading has-text-align-left\">Comp Pool</h3>\n<p class=\"has-text-align-left has-small-font-size wp-block-paragraph\">Mon, 12/14: 12pm-2pm</p>\n<p class=\"has-small-font-size wp-block-paragraph\">Tue, 12/15: 12pm-2pm</p>\n<p class=\"has-text-align-left has-small-font-size wp-block-paragraph\">Wed, 12/16: 12pm-2pm</p>\n<p class=\"has-text-align-left has-small-font-size wp-block-paragraph\">Thu, 12/17: 12pm-2pm</p>\n<p class=\"has-small-font-size wp-block-paragraph\">Fri, 12/18: Closed</p>\n<p class=\"has-text-align-left has-small-font-size wp-block-paragraph\">Sat, 12/19: Closed</p>\n<p class=\"has-small-font-size wp-block-paragraph\">Sun, 12/20: Closed</p>\n<p class=\"has-text-align-left has-small-font-size wp-block-paragraph\"></p>\n<p class=\"has-small-font-size wp-block-paragraph\"></p>\n<h3 class=\"wp-block-heading has-text-align-left\">Dive Pool</h3>\n<p class=\"has-text-align-left has-small-font-size wp-block-paragraph\">Mon, 12/14: 6am-8am, 11am-12pm, &amp; 4pm-6pm</p>\n<p class=\"has-small-font-size wp-block-paragraph\">Tue, 12/15: 6am-8am &amp; 11am-12pm</p>\n<p class=\"has-text-align-left has-small-font-size wp-block-paragraph\">Wed, 12/16: 6am-8am, 11am-12pm, &amp; 4pm-6pm</p>\n<p class=\"has-small-font-size wp-block-paragraph\">Thu, 12/17: 6am-8am, 11am-12pm, &amp; 4pm-6pm</p>\n<p class=\"has-text-align-left has-small-font-size wp-block-paragraph\">Fri, 12/18: 6am-8am</p>\n<p class=\"has-small-font-size wp-block-paragraph\">Sat, 12/19: Closed</p>\n<p class=\"has-small-font-size wp-block-paragraph\">Sun, 12/20: Closed</p>\n<p class=\"has-small-font-size wp-block-paragraph\"></p>\n<p class=\"has-small-font-size wp-block-paragraph\"></p>"
+  "raw_block": "<h3 class=\"wp-block-heading has-text-align-left\">Rec Swim Hours</h3>\n<p class=\"has-small-font-size wp-block-paragraph\">Rec swim hours are subject to change; check the website regularly before coming in*.</p>\n<p class=\"has-small-font-size wp-block-paragraph\">Lanes are available on a first-come, first-served basis during the following times for recreational lap swimming only.</p>\n<p class=\"wp-block-paragraph\"><strong>*<em>Updated 1</em>2<em>/20/26</em></strong></p>\n<h3 class=\"wp-block-heading has-text-align-left\">Comp Pool</h3>\n<p class=\"has-text-align-left has-small-font-size wp-block-paragraph\">Mon, 12/21: Closed</p>\n<p class=\"has-small-font-size wp-block-paragraph\">Tue, 12/22: Closed</p>\n<p class=\"has-text-align-left has-small-font-size wp-block-paragraph\">Wed, 12/23: Closed</p>\n<p class=\"has-text-align-left has-small-font-size wp-block-paragraph\">Thu, 12/24: Closed</p>\n<p class=\"has-small-font-size wp-block-paragraph\">Fri, 12/25: Closed</p>\n<p class=\"has-text-align-left has-small-font-size wp-block-paragraph\">Sat, 12/26: Closed</p>\n<p class=\"has-small-font-size wp-block-paragraph\">Sun, 12/27: Closed</p>\n<p class=\"has-text-align-left has-small-font-size wp-block-paragraph\"></p>\n<p class=\"has-small-font-size wp-block-paragraph\"></p>\n<h3 class=\"wp-block-heading has-text-align-left\">Dive Pool</h3>\n<p class=\"has-text-align-left has-small-font-size wp-block-paragraph\">Mon, 12/21: Closed</p>\n<p class=\"has-small-font-size wp-block-paragraph\">Tue, 12/22: Closed</p>\n<p class=\"has-text-align-left has-small-font-size wp-block-paragraph\">Wed, 12/23: Closed</p>\n<p class=\"has-small-font-size wp-block-paragraph\">Thu, 12/24: Closed</p>\n<p class=\"has-text-align-left has-small-font-size wp-block-paragraph\">Fri, 12/25: Closed</p>\n<p class=\"has-small-font-size wp-block-paragraph\">Sat, 12/26: Closed</p>\n<p class=\"has-small-font-size wp-block-paragraph\">Sun, 12/27: Closed</p>\n<p class=\"has-small-font-size wp-block-paragraph\"></p>\n<p class=\"has-small-font-size wp-block-paragraph\"></p>"
 }
